@@ -10,6 +10,7 @@ post /signup
 |-----|-----|-----|
 |success|String|是否成功|
 |msg|String|消息|
-
+## 正确示例
 ![正确](https://ws1.sinaimg.cn/large/0078urnGly1fv3innznyhj30lh0h3q3t.jpg)
+## 错误示例
 ![错误](https://ws1.sinaimg.cn/large/0078urnGly1fv3ip1hywhj30pp0i8my5.jpg)
