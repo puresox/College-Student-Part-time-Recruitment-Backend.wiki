@@ -69,3 +69,32 @@ del /company/:id/job/:jobId
 ## 正确示例
 ![](https://ws1.sinaimg.cn/large/0078urnGly1fv6ufu65bdj30of07pt94.jpg)
 ## 错误示例
+
+# 获取默认10个兼职
+get /job/default
+## request
+|名称|类型|说明|
+|-----|-----|-----|
+## respond
+|名称|类型|说明|
+|-----|-----|-----|
+|success|String|是否成功|
+|msg|String|消息|
+## 正确示例
+![](https://ws1.sinaimg.cn/large/0078urnGly1fv8toixrj4j30k80l8jsx.jpg)
+## 错误示例
+
+# 搜索兼职
+post /job/search
+## request
+|名称|类型|说明|
+|-----|-----|-----|
+|keyword|String|关键词|
+## respond
+|名称|类型|说明|
+|-----|-----|-----|
+|success|String|是否成功|
+|msg|String|消息|
+## 正确示例
+![](https://ws1.sinaimg.cn/large/0078urnGly1fv8trjm31wj30ln0mc3zw.jpg)
+## 错误示例
