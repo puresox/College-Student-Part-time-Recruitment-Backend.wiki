@@ -26,6 +26,20 @@ get /user/company
 ![](https://ws1.sinaimg.cn/large/0078urnGly1fv6swphx2mj30q00k33zw.jpg)
 ## 错误示例
 
+# 获取用户申请记录
+get /user/application
+## request
+|名称|类型|说明|
+|-----|-----|-----|
+## respond
+|名称|类型|说明|
+|-----|-----|-----|
+|success|String|是否成功|
+|msg|String|消息|
+## 正确示例
+![](https://ws1.sinaimg.cn/large/0078urnGly1fv8ufu0g15j30hg0i7dh1.jpg)
+## 错误示例
+
 
 # 填写用户信息
 post /user
