@@ -98,3 +98,19 @@ post /job/search
 ## 正确示例
 ![](https://ws1.sinaimg.cn/large/0078urnGly1fv8trjm31wj30ln0mc3zw.jpg)
 ## 错误示例
+
+# 申请兼职
+post /job/application
+## request
+|名称|类型|说明|
+|-----|-----|-----|
+|jobId|String|申请的职位id|
+|resumeId|String|所用简历的id|
+## respond
+|名称|类型|说明|
+|-----|-----|-----|
+|success|String|是否成功|
+|msg|String|消息|
+## 正确示例
+![](https://ws1.sinaimg.cn/large/0078urnGly1fv8u6a35y0j30lh0fkdgp.jpg)
+## 错误示例
