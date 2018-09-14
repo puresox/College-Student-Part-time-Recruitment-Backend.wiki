@@ -11,6 +11,6 @@ post /signin
 |success|String|是否成功|
 |msg|String|消息|
 ## 正确示例
-![](https://ws1.sinaimg.cn/large/0078urnGly1fv3j5zwqifj30of0hmmy1.jpg)
+![](https://ws1.sinaimg.cn/large/0078urnGly1fv99v6c05hj30l50grgme.jpg)
 ## 错误示例
 ![](https://ws1.sinaimg.cn/large/0078urnGly1fv3j79238vj30pg0icwfd.jpg)
